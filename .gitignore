@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+runs/
+
+# Generated intermediate data
+data/H2S/
+data/CH4/
+data/CO2/
+data/AIR/
